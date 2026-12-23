@@ -1,0 +1,28 @@
+{
+ "course": "BBB-2014J",
+ "model_hash": "0x2f2daf69feacb87a9cf9f648bb4d2318cc19ab84e3c6528a2e88c104d7c82a33",
+ "n": 30,
+ "issued": 28,
+ "verified": 28,
+ "blocked_below_threshold": 2,
+ "ops": {
+  "Record evaluation (first)": {
+   "real_exec_mean": 99098,
+   "synthetic_exec_mean": 99098,
+   "difference": 0,
+   "n": 30
+  },
+  "Record official grade": {
+   "real_exec_mean": 9870,
+   "synthetic_exec_mean": 9870,
+   "difference": 0,
+   "n": 30
+  },
+  "Issue credential": {
+   "real_exec_mean": 41083,
+   "synthetic_exec_mean": 41083,
+   "difference": 0,
+   "n": 28
+  }
+ }
+}

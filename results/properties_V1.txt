@@ -1,0 +1,19 @@
+G1  holds     Only authorised engines submit
+G1  violated  Only the approved model hash is accepted
+G1  violated  Scores bounded to [0, 100]
+G1  violated  Unknown or inactive course rejected
+G1  violated  Revoked engine can no longer submit
+G2  violated  Engine address stored for each prediction
+G3  violated  No credential without official grade
+G3  n/a       Only the registrar enters grades
+G3  violated  Threshold read from storage, not from the call
+G4  n/a       Record frozen after grading
+G4  violated  Record frozen after issuance
+G5  holds     No duplicate issuance
+G5  violated  Credential hash recomputable from state
+G5  holds     Genuine credential verifies
+G5  holds     Forged hash rejected
+G5  violated  Revoked credential no longer verifies
+G6  violated  Two-step admin transfer
+G6  n/a       Pending admin cannot act before accepting
+V1: 15 properties apply, 11 violated, 4 hold, 3 not applicable

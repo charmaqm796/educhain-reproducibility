@@ -1,0 +1,5 @@
+30 genuine predictions, model 0x2f2daf69..., course BBB-2014J
+Record evaluation (first)      real   99,098.0  synthetic   99,098.0  diff +0.0
+Record official grade          real    9,870.0  synthetic    9,870.0  diff +0.0
+Issue credential               real   41,083.0  synthetic   41,083.0  diff +0.0
+issued 28, verified 28/28, refused below threshold 2

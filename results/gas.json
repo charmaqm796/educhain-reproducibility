@@ -1,0 +1,108 @@
+{
+ "protocol": {
+  "n_students": 30,
+  "seed": 2026,
+  "threshold": 40,
+  "course": "BBB-2014J"
+ },
+ "V2": {
+  "compiler": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+  "vm": "PragueVM",
+  "ops": {
+   "Deployment": {
+    "tx_mean": 950360,
+    "exec_mean": null,
+    "calldata_bytes_max": null,
+    "n": 1
+   },
+   "Authorise AI engine": {
+    "tx_mean": 47854,
+    "exec_mean": 26282,
+    "calldata_bytes_max": 68,
+    "n": 1
+   },
+   "Configure course (once)": {
+    "tx_mean": 71443,
+    "exec_mean": 49087,
+    "calldata_bytes_max": 132,
+    "n": 1
+   },
+   "Record evaluation (first)": {
+    "tx_mean": 122701.6,
+    "exec_mean": 99098,
+    "calldata_bytes_max": 196,
+    "n": 30
+   },
+   "Record evaluation (refresh)": {
+    "tx_mean": 51659.4,
+    "exec_mean": 28055,
+    "calldata_bytes_max": 196,
+    "n": 30
+   },
+   "Record official grade": {
+    "tx_mean": 31952.4,
+    "exec_mean": 9870,
+    "calldata_bytes_max": 100,
+    "n": 30
+   },
+   "Issue credential": {
+    "tx_mean": 63025.4,
+    "exec_mean": 41083,
+    "calldata_bytes_max": 68,
+    "n": 30
+   },
+   "Revoke credential": {
+    "tx_mean": 31666.4,
+    "exec_mean": 9724,
+    "calldata_bytes_max": 68,
+    "n": 30
+   },
+   "Life cycle per student": {
+    "tx_mean": 269338.8,
+    "exec_mean": null,
+    "n": 30
+   }
+  }
+ },
+ "V1": {
+  "compiler": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+  "vm": "PragueVM",
+  "ops": {
+   "Deployment": {
+    "tx_mean": 834885,
+    "exec_mean": null,
+    "calldata_bytes_max": null,
+    "n": 1
+   },
+   "Authorise AI engine": {
+    "tx_mean": 46161,
+    "exec_mean": 24729,
+    "calldata_bytes_max": 36,
+    "n": 1
+   },
+   "Record evaluation (first)": {
+    "tx_mean": 166434.6,
+    "exec_mean": 142771,
+    "calldata_bytes_max": 324,
+    "n": 30
+   },
+   "Record evaluation (refresh)": {
+    "tx_mean": 61180.6,
+    "exec_mean": 37517,
+    "calldata_bytes_max": 324,
+    "n": 30
+   },
+   "Issue credential": {
+    "tx_mean": 166339.6,
+    "exec_mean": 144252,
+    "calldata_bytes_max": 164,
+    "n": 30
+   },
+   "Life cycle per student": {
+    "tx_mean": 393954.8,
+    "exec_mean": null,
+    "n": 30
+   }
+  }
+ }
+}

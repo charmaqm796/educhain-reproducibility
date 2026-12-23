@@ -1,0 +1,11 @@
+compiler 0.8.24+commit.e11b9ed9.Emscripten.clang  VM PragueVM  (30 students)
+operation                        V2 exec      V2 tx   V1 exec      V1 tx
+Deployment                             -    950,360         -    834,885
+Authorise AI engine               26,282     47,854    24,729     46,161
+Configure course (once)           49,087     71,443         -          -
+Record evaluation (first)         99,098    122,702   142,771    166,435
+Record evaluation (refresh)       28,055     51,659    37,517     61,181
+Record official grade              9,870     31,952         -          -
+Issue credential                  41,083     63,025   144,252    166,340
+Revoke credential                  9,724     31,666         -          -
+Life cycle per student                 -    269,339         -    393,955
